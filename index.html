@@ -288,11 +288,11 @@
   .foot{display:flex;justify-content:space-between;gap:28px;flex-wrap:wrap;align-items:flex-start}
   .foot p{font-size:13px;color:var(--muted);max-width:52ch}
   .foot-links{display:flex;gap:22px;font-size:13.5px;color:#b9c6df;flex-wrap:wrap}
-  .demo-badge{
-    position:fixed;left:18px;bottom:18px;z-index:60;padding:7px 12px;border-radius:999px;
-    font-size:11px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;
-    background:rgba(251,191,36,.14);border:1px solid rgba(251,191,36,.55);color:var(--amber);
-    backdrop-filter:blur(8px);pointer-events:none;
+  .demo-chip{
+    margin-left:auto;padding:4px 10px;border-radius:999px;
+    font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;font-weight:700;
+    color:var(--amber);background:rgba(251,191,36,.10);border:1px solid rgba(251,191,36,.5);
+    white-space:nowrap;
   }
   .mobile-call{display:none}
 
@@ -323,7 +323,6 @@
     .hero-facts{gap:18px}
     .form-grid{grid-template-columns:1fr}
     .cta-band{padding:28px 22px;border-radius:20px}
-    .demo-badge{left:12px;right:auto;bottom:76px;font-size:10px}
     .mobile-call{
       display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:55;gap:10px;
     }
@@ -352,6 +351,7 @@
       <svg viewBox="0 0 24 24"><path d="M4 6c0 8 6 14 14 14l2-3-4-2-2 2c-2.5-1-4.5-3-5.5-5.5l2-2-2-4Z"/></svg>
       <a href="tel:+79612411048">+7 (961) 241-10-48</a>
     </div>
+    <div class="topbar-item demo-chip">Демо-макет</div>
   </div>
 </div>
 
@@ -802,8 +802,6 @@
     </div>
   </div>
 </footer>
-
-<div class="demo-badge">Демо-макет</div>
 
 <div class="mobile-call">
   <a class="btn btn-ghost" href="#booking">Заявка</a>
